@@ -1,19 +1,2 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="mert ahmetoğlu — cse @ tu/e, aspiring quantitative trader" />
-</p>
-
-### `> ls ./highlights`
-
-<p align="center">
-  <img src="assets/card-vakifbank.svg" width="49%" alt="VakıfBank — FX & derivatives desk internship, July 2026" />
-  <img src="assets/card-bulls.svg" width="49%" alt="Bulls Portföy — portfolio management internship, August 2026" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/mertahmetoglu/qterm"><img src="assets/card-qterm.svg" width="49%" alt="qterm — real-time btc/usdt trading signal dashboard" /></a>
-  <img src="assets/card-optiver.svg" width="49%" alt="3rd of ~80 teams — Optiver hackathon" />
-</p>
-
-second-year computer science & engineering student at tu/e, working towards a career in quantitative trading. mostly into probability, market making and stochastics.
-
-i speak turkish, english, french and german. away from the screen: hiking, camping and goalkeeping.
+aspiring quantitative trader
+[linkedin.com](https://www.linkedin.com/in/mertahmetoglu/)

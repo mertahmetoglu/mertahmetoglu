@@ -2,10 +2,6 @@
   <img src="assets/header.svg" width="100%" alt="mert ahmetoğlu — cse @ tu/e, aspiring quantitative trader" />
 </p>
 
-<p align="center">
-  <img src="assets/ticker.svg" width="100%" alt="python · probability · market making · stochastics · options" />
-</p>
-
 ### `> ls ./highlights`
 
 <p align="center">
